@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home | Joanah R. Lumanas</title>
+  <meta name="description" content="Home page of Joanah R. Lumanas, BSIT student and aspiring web developer." />
+
+  <!-- Apply saved theme before paint (same snippet on every page) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <strong>Joanah R. Lumanas</strong>
+    <button class="theme-toggle" data-theme-toggle type="button" aria-label="Toggle dark and light mode">
+      <span class="theme-icon">🌙</span><span class="theme-label" hidden></span>
+    </button>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">CT</span> Joanah R. Lumanas </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html">Overview</a>
+      <a href="home.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" data-theme-toggle type="button" aria-label="Toggle dark and light mode">
+        <span class="theme-icon">🌙</span><span class="theme-label">Dark mode</span>
+      </button>
+      <small>BSIT · NBSC</small>
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- ===== HOME: intro + interactive portrait ===== -->
+    <section class="hero" id="home">
+      <div>
+        <p class="eyebrow">Home</p>
+        <h1>Joanah R. Lumanas</h1>
+        <p class="lead">
+         Hello! I am a motivated and hardworking student who is eager to learn new things and improve my skills. My goal is to finish my studies, achieve my dreams, and build a successful future. I am motivated by my family, my personal goals, and my desire to become a better version of myself. I believe that with patience, determination, and hard work, I can overcome challenges and achieve everything I aspire to. I want to continue growing, gain more knowledge and experience, and make my family proud.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="about.html">More about me →</a>
+          <a class="btn" href="portfolio.html">View my work</a>
+        </div>
+      </div>
+
+      <div class="portrait-stage" data-portrait>
+        <div class="portrait-card">
+          <img src="img.jpg.jpeg" alt="Portrait of Joanah R. Lumanas" width="900" height="900" />
+          <span class="portrait-badge">BSIT · NBSC</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AT A GLANCE: short facts that link to the About page ===== -->
+    <section class="reveal" id="glance">
+      <div class="section-head">
+        <p class="eyebrow">At a glance</p>
+        <h2>A quick look</h2>
+      </div>
+      <div class="grid">
+        <a class="card" href="about.html#education" style="color:inherit">
+          <h3>Education</h3>
+          <p>BSIT at Northern Bukidnon State College.</p>
+        </a>
+        <a class="card" href="about.html#skills" style="color:inherit">
+          <h3>Skills</h3>
+          <p>HTML, CSS, JavaScript, Java, Git &amp; GitHub.</p>
+        </a>
+        <a class="card" href="about.html#awards" style="color:inherit">
+          <h3>Achievements</h3>
+          <p>Honor,Best Middle Blocker and Server.</p>
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">© <span id="year"></span> Joanah R. Lumanas </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
